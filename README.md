@@ -5,10 +5,10 @@
 ## Screenshots
 
 ### Fog mode
-![Vortex Void: Screenshot 1](Screenshots/Screenshot1X.png)
+![Vortex Void: Screenshot 1](Screenshots/Screenshot1X.jpeg)
 
 ### The Void mode
-![Vortex Void: Screenshot 2](Screenshots/Screenshot2X.png)
+![Vortex Void: Screenshot 2](Screenshots/Screenshot2X.jpeg)
 
 ## Features
 
