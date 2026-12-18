@@ -1,6 +1,6 @@
 # Vortex Void
 
-![Vortex Void: Cover](Screenshots/Vórtice del Vacío Teal.png).
+![Vortex Void: Cover](Screenshots/VORT.png).
 
 Vortex Void is a dark, atmospheric Obsidian theme featuring dense volumetric fog, monumental industrial silhouettes, and subtle geometric accents. It offers an immersive workspace with customizable visual effects and an alternative **The Void** mode, replacing the fog with deep shadows and darkness.
 
