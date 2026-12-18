@@ -36,6 +36,6 @@ To use **The Void**, install and enable the community plugin **Style Settings**.
 
 ## Version
 
-**0.2.8**
+**0.2.13**
 
 MIT License.
